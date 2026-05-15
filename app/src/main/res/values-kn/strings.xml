@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಕೌಶಲ್ಯ-ಕರ್ನಾಟಕ</string>
+    <string name="app_tagline">ಸ್ಥಳೀಯ ಕೌಶಲ್ಯ ಪ್ರದರ್ಶನ</string>
+    <string name="search_hint">ಹೆಸರು, ವೃತ್ತಿ ಅಥವಾ ಸ್ಥಳದಿಂದ ಹುಡುಕಿ…</string>
+    <string name="hire_me">ನನ್ನನ್ನು ನೇಮಕ ಮಾಡಿ</string>
+    <string name="review_wall">ವಿಮರ್ಶೆ ಗೋಡೆ</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+</resources>
